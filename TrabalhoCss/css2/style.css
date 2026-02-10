@@ -55,7 +55,7 @@ body {
 
 .titulo h4 {
     color: #444;
-    font-weight: normal;
+    font-weight: bold;
 }
 
 .box {
@@ -66,21 +66,25 @@ body {
     padding: 30px;
     border-radius: 12px;
     box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    font-weight: bold;
 }
 
 .box h2 {
     color: #1f6f43;
     margin-bottom: 15px;
+    
+    
 }
 
 .box h3 {
-    font-weight: normal;
     line-height: 1.6;
 }
 
 .box ul {
     padding-left: 20px;
     line-height: 1.8;
+    font-size: 19px;
+    
 }
 
 
@@ -91,6 +95,7 @@ caption, h2 {
     text-align: center;
     font-size: 40px;
     color: #1f6f43;
+    font-weight: bold;
 }
 
 table {
@@ -109,11 +114,15 @@ table th {
     color: white;
     padding: 15px;
     font-size: 16px;
+    font-weight: bold;
+    font-weight: bold;
 }
 
 table td {
     padding: 14px;
     text-align: center;
+    font-weight: bold;
+    font-weight: bold;
 }
 
 table tr:nth-child(even) {
@@ -150,37 +159,7 @@ table tr:hover {
 
 /*------ Agendamneto ------*/
 
-
-nav {
-    position: fixed;
-    top: 0;
-    width: 100%;
-    background: #1f6f43;
-    padding: 15px 0;
-    z-index: 1000;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-}
-
-nav ul {
-    list-style: none;
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    margin: 0;
-    padding: 0;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    font-weight: 600;
-}
-
-nav a:hover {
-    color: #ffd700;
-}
-
-h2 {
+h2, h3 {
     text-align: center;
     color: #1f6f43;
     margin-bottom: 20px;
@@ -204,6 +183,7 @@ input, textarea {
     border: 1px solid #ccc;
     font-size: 14px;
     box-sizing: border-box;
+    font-weight: bold;
 }
 
 input:focus, textarea:focus {
@@ -221,15 +201,37 @@ button {
     font-size: 15px;
     font-weight: bold;
     cursor: pointer;
+    transition: 0,3s;
 }
 
+button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 8px 10px rgba(0,0,0,0.3);
+}
 
+button:active{
+    transform: translateY(-1px);
+    box-shadow: 0 8px 10px rgba(0,0,0,0.3);
+    
+}
 
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    gap: 10px;
+    margin: 15px;
+}
 
-
-
-
-
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    flex-direction: row-reverse;
+    white-space: nowrap;
+    font-weight: bold;
+}
 
 @media (max-width: 768px) {
     nav ul {
